@@ -1,0 +1,8 @@
+remote_theme: arf-io/pages-theme
+plugins:
+  - jekyll-remote-theme
+title: "Engrave governance library"
+description: "Swift library that checks AI agent requests against policy rules, classifies tool calls by risk and sets sandbox levels."
+exclude:
+  - "Package.swift"
+  - "Sources"

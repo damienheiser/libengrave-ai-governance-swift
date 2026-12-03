@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="" width="88" height="88">
+
 # libengrave-ai-governance-swift
 
 A native Swift governance engine for AI agent oversight. Provides declarative policy rules, tool call interception with risk classification, sandbox enforcement, and condition-based evaluation for controlling what AI agents can and cannot do.
